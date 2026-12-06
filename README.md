@@ -1,50 +1,20 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Pedro Villar — signals, samples, symbols, silicon" src="assets/banner-light.svg" width="100%">
-</picture>
+<h1 align="center">Pedro Villar</h1>
+<p align="center">Computer Science & Applied Mathematics · DSP & Digital Communications</p>
 
-I work where mathematics, software and hardware meet: building simulators for digital communication systems and taking algorithms from equations down to bits and RTL.
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-villar-famaf"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Córdoba,_AR-24292f?style=flat-square" alt="Córdoba, Argentina">
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/pedro-villar-famaf) · [DSP log](https://github.com/PedroMVillar/dsp-journey) · Córdoba, Argentina
+<br>
 
-### Now
+- Working at **Celero**
+- Building a bit-accurate DSP simulator in Rust at **Fundación Fulgor**
+- Studying Digital Communication Systems and Forward Error Correction at **Fundación Fulgor**
+- Computer Science and Applied Mathematics at **FaMAF – UNC** · Analista en Computación
 
-|  |  |
-|---|---|
-| **Celero** | Currently working at Celero, Argentina. |
-| **DSP simulator** · Fundación Fulgor | Developing a cycle- and bit-accurate discrete-event simulation engine for digital communication systems, in Rust. It interoperates with MATLAB, cocotb and UVM so RTL can be verified against it. |
-| **DCSS** · Fundación Fulgor | Simulation of Digital Communication Systems: modulation, pulse shaping, carrier and timing recovery, equalization. |
-| **FEC** · Fundación Fulgor | Forward Error Correction: finite fields, block codes, decoding algorithms. |
+<br>
 
-### Education
-
-| Program | Institution | |
-|---|---|---|
-| Licenciatura en Ciencias de la Computación (B.Sc. Computer Science) | FaMAF – UNC | In progress |
-| Licenciatura en Matemática Aplicada (B.Sc. Applied Mathematics) | FaMAF – UNC | In progress |
-| Analista en Computación (Computer Analyst) | FaMAF – UNC | Completed |
-| Digital Communication Systems · Forward Error Correction | Fundación Fulgor | In progress |
-
-### Selected work
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**dsp-journey**](https://github.com/PedroMVillar/dsp-journey) | My path through DSP and digital communications, organized by area: notes, MATLAB scripts, dossiers and references. | MATLAB · Typst |
-| [**FEC-Fulgor**](https://github.com/PedroMVillar/FEC-Fulgor) | Forward Error Correction coursework, including my own `GF(2^m)` algebra library (fields, elements, polynomials) with a pytest suite. | Python · Jupyter |
-| [**golay-tp2**](https://github.com/PedroMVillar/golay-tp2) | Extended Golay (24,12) code: generator and parity-check matrices, encoder, syndrome decoder and weight distribution, built on a GF(2) linear-algebra module. | Python · LaTeX |
-| [**Sist.Instrumentacion**](https://github.com/PedroMVillar/Sist.Instrumentacion) | Instrumentation labs on FPGA: a digital frequency meter with time base, cascaded BCD counters, a control FSM and testbenches. | SystemVerilog · Vivado |
-| [**syntheca**](https://github.com/PedroMVillar/syntheca) | A Claude Code plugin with a 7-agent pipeline that turns textbooks and past exams into study material grounded in cognitive science. | Claude Code · LaTeX |
-| [**ARMv8-FrameArtist**](https://github.com/PedroMVillar/ARMv8-FrameArtist) | An animated scene in pure ARMv8 assembly, drawn by writing directly to the framebuffer on QEMU. | ARMv8 ASM |
-| [**bash-implementation**](https://github.com/PedroMVillar/bash-implementation) | A bash-like shell with pipes, redirection, background jobs and typo suggestions. | C |
-| [**GrayConvolution**](https://github.com/PedroMVillar/GrayConvolution) | A C library for convolution on grayscale images. | C |
-| [**sec-notes**](https://github.com/PedroMVillar/sec-notes) | CTF writeups and notes on offensive security. | Python |
-
-### Toolbox
-
-| | |
-|---|---|
-| **Signal processing & comms** | MATLAB · Python (NumPy, SciPy) · modulation, synchronization (PLL, timing recovery), equalization, channel coding |
-| **Hardware** | SystemVerilog · Vivado · FPGA · RTL verification |
-| **Systems** | Rust · C · C++ · ARMv8 assembly · Linux |
-| **Math & scientific computing** | Python · Julia · Fortran · Haskell |
-| **Writing** | LaTeX · Typst |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,python,matlab,verilog,haskell,julia,fortran,latex,linux,git&perline=12" alt="Tech stack">
+</p>
