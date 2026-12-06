@@ -13,7 +13,7 @@
 - Working at **Celero**
 - Building a bit-accurate DSP simulator in Rust at **Fundación Fulgor**
 - Studying Digital Communication Systems and Forward Error Correction at **Fundación Fulgor**
-- Computer Science and Applied Mathematics at **FaMAF – UNC** · Analista en Computación
+- Computer Science and Applied Mathematics at **FaMAF – UNC** · Computer Analyst (intermediate degree)
 
 <br>
 
