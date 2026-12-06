@@ -1,5 +1,7 @@
 <h1 align="center">Pedro Villar</h1>
-<p align="center">Computer Science & Applied Mathematics · DSP & Digital Communications</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=6E7781&center=true&vCenter=true&width=520&height=30&lines=Computer+Science+%26+Applied+Mathematics;DSP+%26+Digital+Communications" alt="Computer Science & Applied Mathematics · DSP & Digital Communications">
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pedro-villar-famaf"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
